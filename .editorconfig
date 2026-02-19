@@ -32,3 +32,4 @@ indent_size = 2
 # Markdown files
 [*.md]
 trim_trailing_whitespace = false
+const OPENAI_API_KEY = "sk-supersecret1234567890";
